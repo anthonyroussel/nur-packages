@@ -1,17 +1,17 @@
 {
   "prod": {
-    "version": "9.9.10388",
+    "version": "9.9.10489",
     "files": [
       {
-        "url": "ShadowPC-9.9.10388.AppImage",
-        "sha512": "gZ+SFTL9it2CvK+1TPIm8UQTCDanc0i0QHni6zU5LaUFQqyWPaCfHoIfZ24uFD6n3XlymSXFlYOuICgDBCZIJQ==",
-        "size": 254671982,
-        "blockMapSize": 265346
+        "url": "ShadowPC-9.9.10489.AppImage",
+        "sha512": "V3sZ9qBvkfBDxWPO1jSwREsUeTzhwlqiLemxBsjvXNBLsm0UZgobSv8YkHUgoMA4wF6qkBlQtZVKbaauA+7X6Q==",
+        "size": 289380946,
+        "blockMapSize": 301670
       }
     ],
-    "path": "ShadowPC-9.9.10388.AppImage",
-    "sha512": "gZ+SFTL9it2CvK+1TPIm8UQTCDanc0i0QHni6zU5LaUFQqyWPaCfHoIfZ24uFD6n3XlymSXFlYOuICgDBCZIJQ==",
-    "releaseDate": "2026-03-16T16:30:55.283Z"
+    "path": "ShadowPC-9.9.10489.AppImage",
+    "sha512": "V3sZ9qBvkfBDxWPO1jSwREsUeTzhwlqiLemxBsjvXNBLsm0UZgobSv8YkHUgoMA4wF6qkBlQtZVKbaauA+7X6Q==",
+    "releaseDate": "2026-10-28T15:16:26.019Z"
   },
   "preprod": {
     "version": "9.9.10494",
